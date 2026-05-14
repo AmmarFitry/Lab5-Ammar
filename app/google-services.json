@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "424675576537",
+    "project_id": "lab5-ammar-b1636",
+    "storage_bucket": "lab5-ammar-b1636.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:424675576537:android:f1e52af7631743cf650cc8",
+        "android_client_info": {
+          "package_name": "com.example.lab5_ammar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAGUVN4Tbyo8vXceDTE0Aa6TSVD2MDLmv4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
